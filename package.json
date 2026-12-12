@@ -1,0 +1,12 @@
+{
+  "name": "cyber-incident-tabletop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check samples.js && node --check model.js && node --check app.js"
+  },
+  "dependencies": {}
+}
